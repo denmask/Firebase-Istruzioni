@@ -4,7 +4,7 @@ Cosa devi fare per OGNI nuovo progetto:
 👉 Vai su console.firebase.google.com
 👉 Clicca "Aggiungi progetto" → dai un nome → Crea
 
-🗄️ PASSO 2 - ATTIVA IL DATABASE(30 secondi)
+🗄️ PASSO 2 - ATTIVA IL DATABASE (30 secondi)
 👉 Menu a sinistra → Firestore Database → Crea database
 
 👉 Scegli "Avvia in modalità test" → seleziona eur3 → Abilita
